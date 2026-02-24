@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vegas Neon Slot Machine (Swiss Edition)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Background is handled in CSS but we provide a dark overlay -->
+    <div class="bg-overlay"></div>
+
+    <main class="slot-container">
+
+        <header class="game-header">
+            <h1>ROYAL NEON <span>SLOTS</span></h1>
+            <div class="status-panel">
+                <div class="balance-box">BALANCE: <span id="balance">1000</span></div>
+                <div class="win-box">WIN: <span id="win-amount">0</span></div>
+            </div>
+        </header>
+
+        <!-- 5x3 Grid Area -->
+        <div class="reels-frame">
+            <div class="line line-left"></div>
+            <div class="line line-right"></div>
+
+            <div class="reels-grid" id="reels-grid">
+                <!-- Javascript will inject 15 images (5 columns x 3 rows) here -->
+            </div>
+
+        </div>
+
+        <footer class="controls-area">
+
+            <!-- Left Side: Bet & Max -->
+            <div class="control-group">
+                <div class="bet-controls">
+                    <button id="btn-bet-down" class="btn-circular">-</button>
+                    <div class="display-box">
+                        <small>BET</small>
+                        <span id="current-bet">10</span>
+                    </div>
+                    <button id="btn-bet-up" class="btn-circular">+</button>
+                </div>
+                <button id="btn-max-bet" class="btn-action">MAX BET</button>
+            </div>
+
+            <!-- Center: Spin -->
+            <div class="spin-center">
+                <button id="btn-spin" class="btn-spin glow-button">SPIN</button>
+            </div>
+
+            <!-- Right Side: Auto & Turbo -->
+            <div class="control-group">
+                <button id="btn-auto" class="btn-action">AUTO <span id="auto-count" class="hidden">0</span></button>
+                <button id="btn-turbo" class="btn-action">TURBO <span id="turbo-status">OFF</span></button>
+            </div>
+
+        </footer>
+
+    </main>
+
+    <!-- Overlay for Big Wins (Moved to cover full screen) -->
+    <div id="bonus-overlay" class="hidden">
+        <h2 class="glow-text">FREE SPINS BONUS</h2>
+        <p class="sub-glow">3+ Diamonds Found!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
